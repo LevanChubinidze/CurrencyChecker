@@ -14,7 +14,7 @@
 Currency Checker is a command‑line application that retrieves and
 displays real‑time foreign exchange information from the **National Bank
 of Georgia (NBG)**. The goal of the project is to allow users to enter
-any valid 3‑letter ISO currency code and instantly receive the latest
+any valid 3‑letter ISO currency code, and instantly receive the latest
 exchange rate information in a clear, readable format.
 
 The program communicates directly with the NBG Monetary Policy API,
@@ -45,7 +45,7 @@ external API usage.
 
 ## Project Structure
 
-   CurrencyChecker/
+CurrencyChecker/
 │── CurrencyChecker.py
 │── test_project.py
 │── requirements.txt
@@ -63,13 +63,13 @@ external API usage.
 
 ## File‑by‑File Explanation
 
-### **project.py**
+### **CurrencyChecker.py**
 
 The main entry point of the application. It includes all CS50‑required
 top‑level functions:\
 - `get_data()` --- retrieves API data.\
-- `validete_input()` --- validates user currency code input.\
-- `find_currency()` --- searches for a matching currency code inside
+- `validate_input()` --- validates user currency code input.\
+- `find_currency()` --- searches for a matching currency code inside the
 returned API data.\
 - `main()` --- coordinates program flow, displays results, and logs
 history.
@@ -87,7 +87,7 @@ are accepted, transforming them into uppercase format.
 
 ### **helpers/formatter.py**
 
-Formats currency data into a readable output, showing exchange rate,
+Formats currency data into a readable output, showing the exchange rate,
 code, quantity, and date.
 
 ### **helpers/logger.py**
@@ -115,7 +115,7 @@ Lists dependencies:\
     pip install -r requirements.txt
 
 2.  Run the program:
-    python project.py
+    python CurrencyChecker.py
 
 3.  Execute tests:
     pytest
@@ -126,7 +126,7 @@ Lists dependencies:\
 
 The project is organized using a modular folder structure to keep the
 logic separated and maintainable. Wrapping helper functions inside
-`project.py` ensures testability and aligns with CS50 requirements.
+`CurrencyChecker.py` ensures testability and aligns with CS50 requirements.
 Using the NBG API provides real, constantly‑updated data that makes the
 tool practical and realistic.
 
