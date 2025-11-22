@@ -1,0 +1,54 @@
+# -----------------------------
+# Python cache / build files
+# -----------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Byte-compiled / optimized files
+*$py.class
+
+# -----------------------------
+# Virtual environments
+# -----------------------------
+env/
+venv/
+ENV/
+.venv/
+
+# -----------------------------
+# Testing & coverage
+# -----------------------------
+.pytest_cache/
+coverage.xml
+htmlcov/
+.coverage
+
+# -----------------------------
+# Logs & runtime output
+# -----------------------------
+history.txt
+*.log
+
+# -----------------------------
+# IDE / editor files
+# -----------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# -----------------------------
+# OS generated files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# Packaging
+# -----------------------------
+dist/
+build/
+*.egg-info/
